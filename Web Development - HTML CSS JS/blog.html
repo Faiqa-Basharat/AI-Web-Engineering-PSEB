@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+    <style>
+        body { margin: 0; font-family: Verdana, sans-serif; line-height: 1.7; background-color: #f2f5f7; color: #222; }
+        header { background-color: #1f5f8b; color: white; text-align: center; padding: 28px 16px; }
+        header h1 { margin: 0; font-family: Georgia, serif; }
+        header a { color: white; margin: 0 10px; }
+        main { max-width: 680px; margin: auto; padding: 16px; }
+        article, section { background-color: white; border: 1px solid #d5dde3; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+        h2 { margin-top: 0; color: #1f5f8b; font-family: Georgia, serif; }
+        footer { text-align: center; padding: 16px; }
+    </style>
+</head>
+<body>
+    <header id="top">
+        <h1>My Blog</h1>
+        <p>What I am learning and doing</p>
+        <a href="#posts">Posts</a>
+        <a href="#about">About</a>
+    </header>
+
+    <main>
+        <div id="posts">
+            <article>
+                <h2>My first HTML class</h2>
+                <p><small>10 December 2026</small></p>
+                <p>HTML gives a page its structure. I learned to use headings, paragraphs, links and images, and then I put them together into a real page.</p>
+            </article>
+
+            <article>
+                <h2>Padding or margin?</h2>
+                <p><small>8 December 2026</small></p>
+                <p><strong>Padding</strong> is the space inside the border. <strong>Margin</strong> is the space outside it.</p>
+            </article>
+
+            <article>
+                <h2>My study habits</h2>
+                <p><small>5 December 2026</small></p>
+                <ul>
+                    <li>Practise a little every day.</li>
+                    <li>Type the code instead of copying it.</li>
+                    <li>Note down mistakes and their fixes.</li>
+                </ul>
+            </article>
+        </div>
+
+        <section id="about">
+            <h2>About me</h2>
+            <p>I am a web engineering student. I write here to remember what I learn.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
